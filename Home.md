@@ -1,1 +1,9 @@
-Welcome to the Meta wiki!
+# Einleitung
+
+# Hardware
+
+Informationen bezüglich der Sensor-Hardware.
+
+# Firmware
+
+# Server
